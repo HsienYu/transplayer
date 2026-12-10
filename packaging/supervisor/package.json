@@ -4,6 +4,6 @@
   "private": true,
   "description": "Build-time inputs only; never installed by the end user",
   "dependencies": {
-    "pm2": "7.1.1"
+    "pm2": "7.1.4"
   }
 }
